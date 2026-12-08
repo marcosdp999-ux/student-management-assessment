@@ -1,0 +1,25 @@
+<mat-toolbar color="primary" class="toolbar">
+  <mat-icon>school</mat-icon>
+  <span class="brand">Student Management</span>
+</mat-toolbar>
+
+<div class="progress-slot">
+  @if (loading$ | async) {
+    <mat-progress-bar mode="indeterminate" />
+  }
+</div>
+
+<nav mat-tab-nav-bar [tabPanel]="tabPanel" class="nav">
+  @for (tab of tabs; track tab.path) {
+    <a mat-tab-link [routerLink]="tab.path" routerLinkActive #rla="routerLinkActive" [active]="rla.isActive">
+      <mat-icon class="tab-icon">{{ tab.icon }}</mat-icon>
+      {{ tab.label }}
+    </a>
+  }
+</nav>
+
+<mat-tab-nav-panel #tabPanel>
+  <main class="content">
+    <router-outlet />
+  </main>
+</mat-tab-nav-panel>

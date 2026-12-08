@@ -1,0 +1,10 @@
+.toolbar {
+  gap: 12px;
+  background: var(--mat-sys-primary);
+  color: var(--mat-sys-on-primary);
+}
+.brand { font-weight: 500; }
+.progress-slot { height: 4px; }
+.nav { padding: 0 16px; background: var(--mat-sys-surface-container-low); }
+.tab-icon { margin-right: 8px; }
+.content { max-width: 1100px; margin: 0 auto; padding: 16px 24px 48px; }
